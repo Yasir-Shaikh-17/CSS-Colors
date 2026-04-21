@@ -1,0 +1,18 @@
+#main-title{
+    color: blue;
+    background-color: lightblue;
+}
+
+.intro-paragraph{
+    color: purple;
+    background-color: transparent;
+}
+
+#color-box{
+    color: orange;
+    background-color: yellow;
+}
+
+p{
+    background-color: yellowgreen;
+}
